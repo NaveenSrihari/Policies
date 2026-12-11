@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — MathVerse: Calc &amp; Converter</title>
+  <title>Privacy Policy — MathVerse: Multi-Calc &amp; Converter</title>
   <style>
     :root {
       --bg: #faf8f5;
@@ -129,98 +129,143 @@
 <body>
   <main class="container">
     <span class="badge">Privacy Policy</span>
-    <h1>MathVerse: Calc &amp; Converter</h1>
+    <h1>MathVerse: Multi-Calc &amp; Converter</h1>
     <div class="meta">
       <strong>Package Name:</strong> <code>com.mathverse.calculator</code> &bull;
       <strong>Developer / Publisher:</strong> Nayam &bull;
-      <strong>Effective Date:</strong> December 9, 2026
+      <strong>Effective Date:</strong> December 11, 2026
     </div>
 
     <p>
-      This Privacy Policy explains how <strong>MathVerse: Calc &amp; Converter</strong> (<code>com.mathverse.calculator</code>),
+      This Privacy Policy explains how <strong>MathVerse: Multi-Calc &amp; Converter</strong> (<code>com.mathverse.calculator</code>),
       developed and published by <strong>Nayam</strong> ("we," "our," or "us"), handles information when you use our
       Android application.
     </p>
 
     <h2>1. Information We Do Not Collect Directly</h2>
     <p>
-      We do not require you to create an account or sign in to use MathVerse. We do not operate our own central user
-      database to collect your name, email address, contacts, photos, or personal files.
+      MathVerse does not require you to create an account or sign in. We do not operate a developer-hosted user database
+      and do not collect your name, email address, phone number, contacts, photos, personal files, or financial account
+      details.
     </p>
     <p>
-      Your calculations, history items, unit/date inputs, birth time/city preferences, custom business-hours settings,
-      and app preferences (such as theme mode and trial/purchase status) are processed and stored locally on your device.
+      All core math features—including the <strong>Scientific Calculator</strong> and <strong>Learn Why</strong>
+      step-by-step explanations, <strong>Finance</strong> tools (Loan/EMI, SIP/Compound Interest, GST/Tax,
+      Percentage/Discount, and Net Salary estimates), <strong>Learn</strong> tools (Equation Solver, Fraction Solver, and
+      Practice Quizzes), and <strong>Unit Conversions</strong>—are computed entirely on your device. Any numbers or
+      financial scenarios you enter are never uploaded to our servers.
     </p>
 
-    <h2>2. Network &amp; Third-Party Services</h2>
+    <h2>2. Data Stored Locally on Your Device</h2>
     <p>
-      While core calculator, unit conversion, and date/time functions work locally on your device, certain features may
-      use network access or third-party SDKs/services:
+      To provide a fast, offline-ready experience, MathVerse stores the following non-personal app data locally on your
+      device using Android Jetpack DataStore:
+    </p>
+    <ul>
+      <li><strong>App Preferences:</strong> Theme mode, accent color palette, decimal precision, rounding mode, numbering format, default angle unit (DEG/RAD), auto-expand insights toggle, and haptic/keypress sound settings.</li>
+      <li><strong>Calculation History:</strong> Recent committed calculator expressions and results (up to 250 entries), searchable and deletable at any time inside the app.</li>
+      <li><strong>Cached Currency Exchange Rates:</strong> The latest downloaded currency rate table and fetch timestamp so conversions continue working offline.</li>
+      <li><strong>Trial, Daily Quota &amp; License Status:</strong> Local records used to manage free trial/daily allowance states and your Lifetime Pro unlock status.</li>
+    </ul>
+    <p>
+      If you choose to copy or share a calculation or financial summary, that action uses Android's built-in clipboard or
+      share sheet and is controlled entirely by you.
+    </p>
+
+    <h2>3. Network Requests &amp; Third-Party Services</h2>
+    <p>
+      Core calculator, finance, learning, and unit conversion features work offline. Network access or third-party
+      services are used only for the following purposes:
     </p>
     <ul>
       <li>
-        <strong>Currency Exchange Rates:</strong> When you use the Currency converter or tap Refresh, the app may request
-        current exchange rate data from third-party currency rate APIs and may cache recent rates locally on your device
-        for offline convenience.
+        <strong>Live Currency Exchange Rates (Cache-First, Refresh on Demand):</strong> The Currency Converter uses
+        cached or built-in rates by default. Only when no cached rate exists yet or when you explicitly tap
+        <strong>Refresh</strong> does the app send a read-only HTTPS request (containing no personal data or user inputs)
+        to public exchange-rate providers—<code>open.er-api.com</code> (ExchangeRate-API), with fallback to
+        <code>cdn.jsdelivr.net</code> / <code>latest.currency-api.pages.dev</code> (Currency-API) and
+        <code>api.frankfurter.dev</code> (Frankfurter / ECB)—to update the local cache. As with any standard web request,
+        these providers may receive technical connection metadata such as your IP address and app user-agent.
       </li>
       <li>
-        <strong>Google AdMob (Advertising):</strong> The app may display banner ads, optional rewarded ads (such as unlocking
-        in-depth step-by-step explanations), or non-intrusive ad placements through Google AdMob. Google and its advertising
-        partners may collect or process device identifiers (such as the Android Advertising ID), IP address, approximate
-        location derived from IP, and ad interaction/diagnostic data in accordance with Google's privacy policies.
+        <strong>Advertising (Free Tier):</strong> For users who have not upgraded to Lifetime Pro, the app may display
+        bottom banner ads, optional rewarded ads (such as unlocking an in-depth step-by-step breakdown or earning bonus
+        daily Pro actions), or exit interstitial placements. When live Google AdMob ad serving is active in Google Play
+        releases, Google and its advertising partners may collect or process device identifiers (such as the Android
+        Advertising ID), IP address, approximate location inferred from IP, and ad interaction/diagnostic data in
+        accordance with Google's privacy policies. Upgrading to <strong>Lifetime Pro</strong> removes ads.
       </li>
       <li>
-        <strong>Google Play Billing &amp; Google Play Services:</strong> Optional upgrades (such as Lifetime Pro) and
-        app updates/licensing are handled through Google Play. We do not receive or store your full payment card details.
+        <strong>Google Play Billing &amp; Google Play Services:</strong> Optional one-time <strong>Lifetime Pro</strong>
+        upgrades, purchase restoration, and app distribution/licensing are processed by Google Play. We do not receive,
+        view, or store your payment card, UPI, or bank account details.
       </li>
     </ul>
 
     <div class="note">
-      <strong>Third-Party Policies:</strong> You can review how Google handles data across its services at
+      <strong>Third-Party Policies:</strong> You can review how Google handles data across Google Play and Google
+      advertising services at
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms</a>.
     </div>
 
-    <h2>3. Permissions</h2>
-    <p>Depending on the features you use, the app may request only minimal permissions necessary for functionality:</p>
+    <h2>4. App Permissions</h2>
+    <p>MathVerse requests only the minimal Android permissions required for its features:</p>
     <ul>
-      <li><strong>Internet &amp; Network State:</strong> Used to fetch currency exchange rates, load/display ads, and verify Play billing/app status.</li>
+      <li><strong>Internet (<code>INTERNET</code>) &amp; Network State (<code>ACCESS_NETWORK_STATE</code>):</strong> Used to fetch live currency exchange rates when requested, load ads on the free tier, and verify Google Play Billing/licensing status.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used solely for optional haptic/tactile keypress feedback, which you can turn off anytime in Settings.</li>
     </ul>
-    <p>The app does not ask for access to your contacts, camera, microphone, or precise GPS location for core calculation features.</p>
-
-    <h2>4. Data Retention &amp; Your Choices</h2>
-    <ul>
-      <li>
-        <strong>Local App Data:</strong> Calculation history and saved preferences stay on your device until you clear them
-        in the app, clear app storage/cache in Android Settings, or uninstall the app.
-      </li>
-      <li>
-        <strong>Ad Preferences:</strong> Depending on your device and region, you can reset your Advertising ID or manage
-        ad personalization choices in your Android device settings.
-      </li>
-    </ul>
-
-    <h2>5. Children's Privacy</h2>
     <p>
-      MathVerse provides general math, conversion, and time utility tools and does not knowingly collect personal
-      information directly from children. If you are a parent or guardian and have questions about your child's use of
-      the app, please contact us using the details below.
+      The app does <strong>not</strong> request access to your contacts, camera, microphone, photos/media, SMS, call logs,
+      or precise GPS location.
     </p>
 
-    <h2>6. Changes to This Privacy Policy</h2>
+    <h2>5. Data Retention, Backup &amp; Your Choices</h2>
+    <ul>
+      <li>
+        <strong>Clearing Local Data:</strong> You can clear individual or all calculation history entries inside the app,
+        or remove all locally stored app data by clearing storage/cache in Android Settings or uninstalling the app.
+      </li>
+      <li>
+        <strong>Android Backup:</strong> The app allows standard Android Backup for local preferences if enabled on your
+        device. You can manage or disable device backups in your Android system settings.
+      </li>
+      <li>
+        <strong>Ad &amp; Feedback Controls:</strong> You can disable haptics and keypress sounds inside MathVerse
+        Settings, and you can reset your Android Advertising ID or adjust ad personalization preferences in your Android
+        device settings.
+      </li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
     <p>
-      We may update this Privacy Policy from time to time as features or third-party SDK requirements evolve. Any updates
-      will be posted on this page with an updated effective date.
+      MathVerse includes general math utilities and educational practice tools (such as equation solving, fraction
+      simplification, and math quizzes) designed for a broad audience, including students and adults. We do not knowingly
+      collect personal information directly from children. If you are a parent or guardian and have questions regarding
+      your child's use of the app, please contact us using the details below.
     </p>
 
-    <h2>7. Contact</h2>
+    <h2>7. Informational Disclaimer</h2>
     <p>
-      If you have questions or concerns about this Privacy Policy or <strong>MathVerse: Calc &amp; Converter</strong>, you
-      can reach us via our GitHub repository or support page associated with the <strong>Nayam</strong> publisher
-      profile on Google Play.
+      Financial calculations (EMI, SIP, GST/tax, discounts, and salary estimates) and currency conversions are provided
+      for educational and informational planning purposes only and should not be treated as professional financial, tax,
+      or investment advice.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time as app features, currency providers, or third-party SDK
+      requirements evolve. Any updates will be published on this page with a revised effective date.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      If you have questions or concerns about this Privacy Policy or <strong>MathVerse: Multi-Calc &amp; Converter</strong>,
+      please contact us through the developer contact email or support link listed under the <strong>Nayam</strong>
+      publisher profile on Google Play, or via our associated GitHub repository.
     </p>
 
     <footer>
-      &copy; 2026 Nayam. All rights reserved. MathVerse: Calc &amp; Converter (<code>com.mathverse.calculator</code>).
+      &copy; 2026 Nayam. All rights reserved. MathVerse: Multi-Calc &amp; Converter (<code>com.mathverse.calculator</code>).
     </footer>
   </main>
 </body>
